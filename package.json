@@ -1,0 +1,41 @@
+{
+  "name": "sentinel",
+  "version": "1.0.0",
+  "description": "",
+  "type": "module",
+  "scripts": {
+    "dev": "tsup src/index.ts src/auditor/worker.ts --watch --format esm",
+    "build": "tsup src/index.ts src/auditor/worker.ts --format esm --clean",
+    "test": "vitest run --coverage",
+    "test:watch": "vitest"
+  },
+  "bin": {
+    "sentinel": "./dist/index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "chalk": "^5.6.2",
+    "colorette": "^2.0.20",
+    "commander": "^14.0.3",
+    "dotenv": "^17.4.1",
+    "enquirer": "^2.4.1",
+    "execa": "^9.6.1",
+    "find-process": "^2.1.1",
+    "fkill": "^10.0.3",
+    "get-port": "^7.2.0",
+    "is-interactive": "^2.0.0",
+    "pino": "^10.3.1",
+    "semver": "^7.7.4",
+    "tsup": "^8.5.1",
+    "typescript": "^6.0.2",
+    "vitest": "^4.1.4"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.2",
+    "@types/semver": "^7.7.1",
+    "@vitest/coverage-v8": "^4.1.4",
+    "tsx": "^4.21.0"
+  }
+}

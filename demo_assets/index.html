@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sentinel Demo Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Fira+Code&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="sidebar">
+        <div class="logo-area">
+            <img src="sentinel_logo.png" alt="Sentinel Logo">
+            <h1>SENTINEL</h1>
+        </div>
+        <p class="dim" style="font-size: 0.8rem;">THE DETERMINISTIC DEVELOPMENT GATEWAY</p>
+        
+        <div class="scenarios">
+            <button class="scenario-btn" onclick="runScenario('versions')">1. Version Enforcement</button>
+            <button class="scenario-btn" onclick="runScenario('warden')">2. Smart Provisioning</button>
+            <button class="scenario-btn" onclick="runScenario('clean-slate')">3. Clean Slate Port</button>
+            <button class="scenario-btn" onclick="runScenario('ci-mode')">4. CI Fail-Hard</button>
+            <button class="scenario-btn" onclick="runScenario('security')">5. Security Audit</button>
+        </div>
+
+        <div style="margin-top: auto;">
+            <p class="dim" style="font-size: 0.7rem;">BUILD 1.0.0-PROD</p>
+        </div>
+    </div>
+
+    <div class="main-content">
+        <div class="terminal-container" id="terminal">
+            <div class="terminal-header">
+                <div class="dot red"></div>
+                <div class="dot yellow"></div>
+                <div class="dot green"></div>
+                <span style="margin-left: 1rem; opacity: 0.5;">sentinel — dev</span>
+            </div>
+            <div id="output">
+                <div class="log-line">Sentinel v1.0.0 is ready. Select a scenario to start simulation.</div>
+            </div>
+            <span class="cursor"></span>
+        </div>
+    </div>
+
+    <script src="scenarios.js"></script>
+</body>
+</html>
