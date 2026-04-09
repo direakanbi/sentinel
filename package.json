@@ -1,5 +1,5 @@
 {
-  "name": "sentinel",
+  "name": "sentinel-gateway",
   "version": "1.0.0",
   "description": "",
   "type": "module",
@@ -7,8 +7,15 @@
     "dev": "tsup src/index.ts src/auditor/worker.ts --watch --format esm",
     "build": "tsup src/index.ts src/auditor/worker.ts --format esm --clean",
     "test": "vitest run --coverage",
-    "test:watch": "vitest"
+    "test:watch": "vitest",
+    "prepublishOnly": "npm run build"
   },
+  "files": [
+    "dist",
+    "README.md",
+    "package.json"
+  ],
+
   "bin": {
     "sentinel": "./dist/index.js"
   },
